@@ -280,6 +280,8 @@ By targeting the right place to post your job offer to, you're increasing your c
 
 - [Awesome Job Boards](https://github.com/tramcar/awesome-job-boards) - Niche job boards by domains, technology, roles and area.
 
+- [EngineerJobs.io](https://engineerjobs.io/) - Multi-discipline engineering job board with 4,600+ live openings and quarterly salary & remote benchmarks.
+
 - [Hiring Without Whiteboards](https://github.com/poteto/hiring-without-whiteboards) - List of companies without the kind of CS trivia questions that are associated with bad interview practices.
 
 ### Hiring Process
